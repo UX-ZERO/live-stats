@@ -1,0 +1,11 @@
+[
+  {
+    "name": "live-stats",
+    "version": "1.0.0",
+    "description": "Live PC performance, Discord account activity, DM contacts, game activity and uptime dashboard.",
+    "warning": "Windows PC performance metrics require the separately installed LiveStats-Local.ps1 helper.",
+    "format": "js",
+    "url": "https://github.com/UX-ZERO/live-stats/releases/latest/download/Live-Stats.js",
+    "sha256": "ee8b9487e3a5b4c4a50e9ffede458efe0ff28fbee949a64c1f8512f35635b23a"
+  }
+]
